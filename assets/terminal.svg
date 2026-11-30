@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+  <style>
+    .win   { fill: #1e1e2e; }
+    .bar   { fill: #181825; }
+    .dot   { width: 12px; height: 12px; }
+    text   { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 16px; fill: #cdd6f4; }
+    .pr    { fill: #a6e3a1; }
+    .dir   { fill: #89b4fa; }
+    .mut   { fill: #6c7086; }
+    .ln    { opacity: 0; animation: show 0.01s forwards; }
+    .d1 { animation-delay: 0.5s; }  .d2 { animation-delay: 1.5s; }
+    .d3 { animation-delay: 2.3s; }  .d4 { animation-delay: 3.3s; }
+    .d5 { animation-delay: 4.1s; }  .d6 { animation-delay: 5.1s; }
+    .d7 { animation-delay: 6.0s; }
+    .cursor { fill: #cdd6f4; animation: blink 1s step-end infinite; }
+    @keyframes show  { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <rect width="800" height="360" rx="12" class="win"/>
+  <rect width="800" height="40" rx="12" class="bar"/>
+  <rect y="28" width="800" height="12" class="bar"/>
+  <circle cx="24"  cy="20" r="6" fill="#f38ba8"/>
+  <circle cx="44"  cy="20" r="6" fill="#f9e2af"/>
+  <circle cx="64"  cy="20" r="6" fill="#a6e3a1"/>
+  <text x="400" y="25" text-anchor="middle" class="mut" style="font-size:13px">cx27@archlinux: ~</text>
+
+  <text x="28" y="82" class="ln d1"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> whoami</text>
+  <text x="28" y="112" class="ln d2">cx27</text>
+
+  <text x="28" y="152" class="ln d3"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> cat focus.txt</text>
+  <text x="28" y="182" class="ln d4">systems · security · late-night code</text>
+
+  <text x="28" y="222" class="ln d5"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> ./status.sh</text>
+  <text x="28" y="252" class="ln d6"><tspan class="pr">[ok]</tspan> building 89Secondstuff-API</text>
+
+  <text x="28" y="292" class="ln d7"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> <tspan class="cursor">█</tspan></text>
+</svg>
