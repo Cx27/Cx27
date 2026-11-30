@@ -1,38 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
   <style>
-    .win   { fill: #1e1e2e; }
-    .bar   { fill: #181825; }
-    .dot   { width: 12px; height: 12px; }
-    text   { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 16px; fill: #cdd6f4; }
-    .pr    { fill: #a6e3a1; }
-    .dir   { fill: #89b4fa; }
-    .mut   { fill: #6c7086; }
-    .ln    { opacity: 0; animation: show 0.01s forwards; }
-    .d1 { animation-delay: 0.5s; }  .d2 { animation-delay: 1.5s; }
-    .d3 { animation-delay: 2.3s; }  .d4 { animation-delay: 3.3s; }
-    .d5 { animation-delay: 4.1s; }  .d6 { animation-delay: 5.1s; }
-    .d7 { animation-delay: 6.0s; }
+    .win { fill: #1e1e2e; }
+    .bar { fill: #181825; }
+    text { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; font-size: 16px; fill: #cdd6f4; }
+    .pr  { fill: #a6e3a1; }
+    .dir { fill: #89b4fa; }
+    .key { fill: #f5c2e7; }
+    .mut { fill: #6c7086; }
+    .ln  { opacity: 0; animation: show 0.01s forwards; }
     .cursor { fill: #cdd6f4; animation: blink 1s step-end infinite; }
     @keyframes show  { to { opacity: 1; } }
     @keyframes blink { 50% { opacity: 0; } }
   </style>
 
-  <rect width="800" height="360" rx="12" class="win"/>
+  <rect width="800" height="500" rx="12" class="win"/>
   <rect width="800" height="40" rx="12" class="bar"/>
   <rect y="28" width="800" height="12" class="bar"/>
-  <circle cx="24"  cy="20" r="6" fill="#f38ba8"/>
-  <circle cx="44"  cy="20" r="6" fill="#f9e2af"/>
-  <circle cx="64"  cy="20" r="6" fill="#a6e3a1"/>
+  <circle cx="24" cy="20" r="6" fill="#f38ba8"/>
+  <circle cx="44" cy="20" r="6" fill="#f9e2af"/>
+  <circle cx="64" cy="20" r="6" fill="#a6e3a1"/>
   <text x="400" y="25" text-anchor="middle" class="mut" style="font-size:13px">cx27@archlinux: ~</text>
 
-  <text x="28" y="82" class="ln d1"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> whoami</text>
-  <text x="28" y="112" class="ln d2">cx27</text>
+  <text x="28" y="80"  class="ln" style="animation-delay:0.5s"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> whoami</text>
+  <text x="28" y="108" class="ln" style="animation-delay:1.0s">cx27</text>
 
-  <text x="28" y="152" class="ln d3"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> cat focus.txt</text>
-  <text x="28" y="182" class="ln d4">systems · security · late-night code</text>
+  <text x="28" y="148" class="ln" style="animation-delay:1.5s"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> cat focus.txt</text>
+  <text x="28" y="176" class="ln" style="animation-delay:2.0s">systems · security · late-night code</text>
 
-  <text x="28" y="222" class="ln d5"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> ./status.sh</text>
-  <text x="28" y="252" class="ln d6"><tspan class="pr">[ok]</tspan> building 89Secondstuff-API</text>
+  <text x="28" y="216" class="ln" style="animation-delay:2.5s"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> cat stack.txt</text>
+  <text x="28" y="244" class="ln" style="animation-delay:3.0s"><tspan class="key">os</tspan>      Arch Linux · Hyprland · zsh + kitty</text>
+  <text x="28" y="272" class="ln" style="animation-delay:3.5s"><tspan class="key">web</tspan>     Remix v2</text>
+  <text x="28" y="300" class="ln" style="animation-delay:4.0s"><tspan class="key">editor</tspan>  VS Code · Neovim</text>
 
-  <text x="28" y="292" class="ln d7"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> <tspan class="cursor">█</tspan></text>
+  <text x="28" y="340" class="ln" style="animation-delay:4.5s"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> ls projects/</text>
+  <text x="28" y="368" class="ln" style="animation-delay:5.0s"><tspan class="dir">89Secondstuff-API/</tspan>        <tspan class="mut">backend · thrift platform</tspan></text>
+  <text x="28" y="396" class="ln" style="animation-delay:5.5s"><tspan class="dir">89secondstuff-frontend/</tspan>   <tspan class="mut">Remix v2 · thrift platform</tspan></text>
+
+  <text x="28" y="436" class="ln" style="animation-delay:6.0s"><tspan class="pr">cx27@arch</tspan><tspan class="dir">:~$</tspan> cat contact.txt</text>
+  <text x="28" y="464" class="ln" style="animation-delay:6.5s">web     cx27.site</text>
+  <text x="28" y="492" class="ln" style="animation-delay:7.0s">github  @Cx27</text>
 </svg>
